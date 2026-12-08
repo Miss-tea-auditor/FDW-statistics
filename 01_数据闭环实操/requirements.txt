@@ -1,0 +1,2 @@
+pyyaml>=6.0
+# collect.py / clean.py / desensitize.py 仅依赖 Python 3.9+ 标准库
